@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ballamas Home</title>
+  <link rel="stylesheet" href="/src/output.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <main class="fixed  left-0 w-full bg-white shadow z-50">
+    <div class="container mx-auto flex items-center justify-between py-2 sm:py-3 md:py-4 px-4 md:px-0">
+      <!-- Hamburger mobile -->
+      <div class="md:hidden">
+        <button id="hamburger" class="focus:outline-none">
+          <i class="fa-solid fa-bars text-2xl"></i>
+        </button>
+      </div>
+      <!-- Menu principal desktop -->
+      <nav class="hidden md:flex gap-4 lg:gap-6">
+        <ul class="flex items-center gap-4 lg:gap-6">
+          <li><a href="#" class="hover:text-gray-700">Men</a></li>
+          <li><a href="#" class="hover:text-gray-700">Women</a></li>
+          <li><a href="#" class="hover:text-gray-700">Kids</a></li>
+          <li><a href="#" class="hover:text-gray-700">Collection</a></li>
+        </ul>
+      </nav>
+
+      <!-- Logo -->
+      <div class="flex-1 flex justify-center md:justify-center">
+        <img src="src/assets/images/variants=dark.png" alt="logo" class="h-8 sm:h-10 md:h-12">
+      </div>
+
+      <!-- Menu secondaire desktop -->
+      <nav class="hidden md:flex gap-2 lg:gap-4">
+        <ul class="flex items-center gap-2 lg:gap-4 text-sm sm:text-base">
+          <li><a href="#" class="hover:text-gray-700">Shop</a></li>
+          <li><a href="#" class="hover:text-gray-700">About Us</a></li>
+          <li><i class="fa-regular fa-user"></i> <a href="#" class="hover:text-gray-700">Account</a></li>
+          <li><a href="#" class="hover:text-gray-700">Cat(0)</a></li>
+          <li><i class="fa-solid fa-magnifying-glass"></i></li>
+        </ul>
+      </nav>
+
+      <!-- Icônes mobile -->
+      <div class="flex items-center gap-4 md:hidden text-lg">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </div>
+
+    <!-- Menu mobile déroulant -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white shadow-md">
+      <ul class="flex flex-col p-4 space-y-2">
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Men</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Women</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Kids</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Collection</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Shop</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">About Us</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Account</a></li>
+        <li><a href="#" class="block py-2 px-4 hover:bg-gray-100">Cat(0)</a></li>
+      </ul>
+    </div>
+  </main>
+  <!-- hero -->
+  <div class="container mx-auto px-6 py-16 lg:py-24 ">
+      <section class=" relative w-full">
+          <!-- image -->
+          <img src="src/assets/images/jordan-essentials-chicago-mens-jacket-N0ch5l.png" class="w-full h-105 object-cover  rounded-3xl" alt="">
+            <div class="absolute inset-0 bg-black/40 rounded-3xl"></div>
+              <!-- texte -->
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-center text-white px-6">
+              <p class="text-sm tracking-widest mb-4">________  we bring new fashion to the world ________</p>
+              <h1 class="text-3xl md:text-5xl font-bold max-w-3xl leading-tight mb-6"> DISCOVER THE LATEST FASHION TRENDS HERE</h1>
+              <p class="text-base max-w-xl text-gray-200 mb-8">Discover a world of fashion with our meticulously curated outfits.Shop now to update your wardrobe with chic and stylish outfits.</p>
+              <button onclick="window.location.href='product.html'" class="bg-white text-black px-6 py-3 rounded-full flex items-center gap-2 hover:bg-black hover:text-white transition">
+                    Start shopping
+                    <i class="fa-solid fa-square-arrow-up-right"></i>
+              </button>
+            </div>
+      </section>
+  </div>
+  <section class="max-w-7xl container mx-auto px-4 sm:px-6 lg:px-16 mt-5">
+          <!-- title -->
+          <h1 class="text-xl sm:text-2xl md:text-3xl font-bold text-center mb-6 sm:mb-8 leading-snug">
+            Discover the latest trends in summer fashion.
+            Shop now and refresh your wardrobe with our stylish summer shirts
+          </h1>
+    <!-- menu des catégories -->
+    <nav class="flex justify-center mt-4 sm:mt-6">
+      <ul class="flex flex-wrap gap-2 sm:gap-4">
+        <li><a class="px-4 py-2 sm:px-5 sm:py-2 rounded-full bg-black text-white text-xs sm:text-sm md:text-base" href="#">All 132</a></li>
+        <li><a class="px-4 py-2 sm:px-5 sm:py-2 rounded-full border hover:bg-black hover:text-white text-xs sm:text-sm md:text-base" href="#">Accessories 13</a></li>
+        <li><a class="px-4 py-2 sm:px-5 sm:py-2 rounded-full border hover:bg-black hover:text-white text-xs sm:text-sm md:text-base" href="#">Featured 67</a></li>
+        <li><a class="px-4 py-2 sm:px-5 sm:py-2 rounded-full border hover:bg-black hover:text-white text-xs sm:text-sm md:text-base" href="#">Unisex 52</a></li>
+      </ul>
+    </nav>
+
+    <!-- product grid 1 -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 mt-8 sm:mt-12">
+        <!-- Card 1 -->
+        <div class="rounded-3xl p-4 sm:p-6 relative overflow-hidden">
+          <button class="absolute m-2 sm:m-4 uppercase text-xs sm:text-sm bg-white px-2 sm:px-3 py-1 rounded-full shadow">Get off 20%</button>
+          <img class="w-full rounded-3xl object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
+          <h3 class="mt-2 sm:mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
+          <span class="text-gray-500">$99</span>
+        </div>
+         <!-- Card 2 -->
+        <div class="rounded-3xl p-4 sm:p-6 relative overflow-hidden">
+          <button class="absolute m-2 sm:m-4 uppercase text-xs sm:text-sm bg-white px-2 sm:px-3 py-1 rounded-full shadow">Get off 20%</button>
+          <img class="w-full rounded-3xl object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
+          <h3 class="mt-2 sm:mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
+          <span class="text-gray-500">$99</span>
+        </div>
+         <!-- Card 3 -->
+        <div class="rounded-3xl p-4 sm:p-6 relative overflow-hidden">
+          <img class="w-full rounded-3xl object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
+          <h3 class="mt-2 sm:mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
+          <span class="text-gray-500">$99</span>
+        </div>
+      </div>     
+    </div>
+    <!-- Grid 2 -->
+     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8  ">
+          <!-- card -->
+          <div class=" rounded-3xl p-6 relative overflow-hidden">
+            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
+            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
+            <span class="text-gray-500">$99</span>
+          </div> 
+          <!-- card -->
+          <div class="relative rounded-3xl p-6 overflow-hidden">
+            <button class="absolute m-4 uppercase text-xs bg-white px-3 py-1 rounded-full shadow">Get off 20%</button>
+            <img  class="w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
+            <div class="absolute bottom-30 left-6 right-6 flex gap-2" >
+              <button class="flex-1 bg-white text-black p-2 m-2 rounded-full text-sm font-medium hover:bg-black  hover:text-white transition  "> <i class="fa-solid fa-bag-shopping"></i> ADD TO CART</button>
+              <button class="flex-1  text-white p-2 m-2 border rounded-full text-sm font-medium  hover:bg-black transition ">BUY NOW</button>
+            </div>
+            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
+            <span class="text-gray-500">$99</span>
+
+          </div>
+          <!-- card -->
+          <div class=" rounded-3xl p-6 relative overflow-hidden">
+            <img class=" w-full rounded-3xl  object-contain" src="src/assets/images/M+NSW+SW+AIR+CREW+FLC+BB.png" alt="">
+            <h3 class="mt-4 font-semibold text-lg">SUMMER SHIRT</h3>
+            <span class="text-gray-500">$99</span>
+          </div> 
+       </div>
+  </section>
+  <!-- Bouton View More centré -->
+  <div class="flex justify-center mb-8">
+      <button class="px-5 py-2 rounded-full hover:bg-black hover:text-white border border-black text-sm transition-colors duration-300">
+            View More
+      </button>
+  </div>
+  <!-- section collection -->
+        <section class="container mx-auto px-4 sm:px-6 mt-20">
+          <h1 class="text-3xl font-bold text-center mt-15">OUR COLLECTION</h1>
+
+          <div class=" mt-4 pb-15 grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="relative rounded-3xl overflow-hidden">
+              <img class="w-full .h-[300px] sm:.h-[400px] object-contain" src="src/assets/images/tech-mens-fleece-shacket-W5pmdx.png" />
+              <button class="absolute bottom-4 left-4 bg-white px-4 py-2 rounded-full text-sm">
+                  LEARN MORE
+              </button>
+            </div>
+
+            <div class="relative rounded-3xl overflow-hidden">
+              <img class="w-full .h-[300px] sm:.h-[400px] object-cover" src="src/assets/images/abraham-george-wwVtHt5Px18-unsplash.png" />
+              <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center">
+                <h2 class="text-3xl sm:text-5xl font-bold">CLASSIC MEN</h2>
+                <p class="text-sm sm:text-lg">We're changing the way things get made</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- footer -->
+        <footer class="bg-black text-white   ">
+            <div class=" container px-2 m-auto grid grid-cols-1 lg:grid-cols-2">
+              <!-- partie1 de la grille --> 
+              <div class="max-w-md">
+                <img  class="p-8" src="src/assets/images/BALLAMAS.png" alt="" >
+                <h4 class="text-gray-400 ml-8 text-sm mb-6 leading-relaxed">Subscribe to our newsletter for upcoming products and best discount for all items</h4>
+                <div class="flex gap-2 ml-4">
+                    <input class="flex-1 bg-transparent border border-gray-600 rounded-full px-6 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-white transition" type="email" placeholder="Your email">
+                    <button type="submit" class="bg-white text-black px-6 py-3 rounded-full font-semibold hover:bg-gray-200 transition">Subscribe</button>
+                </div>
+              </div>
+              <!-- partie2 de la grille -->
+              <div class="grid grid-cols-3 gap-8 p-8">
+                <div>
+                  <!--section produit-->
+                  <h3 class="text-lg font-semibold mb-4">Produit</h3>
+                  <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Jacket</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">T-shirt</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Jacket</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Shoes</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Sunglasses</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <!--section categories-->
+                  <h3 class="text-lg font-semibold mb-4">Categories</h3>
+                  <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Men</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Women</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Kids</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Gift</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">New arrival</a></li>
+                  </ul>
+                </div>
+                <div>
+                  <!--section produit-->
+                  <h3 class="text-lg font-semibold mb-4">Our Social Media</h3>
+                  <ul class="space-y-3 text-gray-400">
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Instagram</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Facebook</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">Youtube</a></li>
+                    <li><a href="#" class="hover:text-white transition cursor-pointer">X</a></li>
+                  </ul>
+                </div> 
+              </div>
+            </div>
+            <!-- copyright -->
+            <div class="mt-12 pt-6 text-center border-t border-gray-800">
+              <p class="text-gray-500 text-xs"> © BALLAMAS 2024 by waris</p>
+            </div>
+        </footer>
+        
+
+   
+
+ 
+
+
+ <script src="main.js"></script> 
+</body>
+</html>
